@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Finish MongoDB homework",
+    "content": "Verify all 5 CRUD endpoints on branch 02-mongodb and test Render deployment.",
+    "tag": "Work"
+  },
+  {
+    "title": "Grocery list",
+    "content": "Lactose-free milk, apples, rosebuds, olive oil.",
+    "tag": "Shopping"
+  },
+  {
+    "title": "Gym & sauna routine",
+    "content": "Calisthenics 3x/week, pull-ups, dips, hanging leg raises.",
+    "tag": "Health"
+  },
+  {
+    "title": "Backend architecture idea",
+    "content": "Split validation schemas into a dedicated validators folder in the next task.",
+    "tag": "Ideas"
+  },
+  {
+    "title": "Team sync notes",
+    "content": "Confirm JOHSC agenda items and safety checklist updates.",
+    "tag": "Meeting"
+  }
+]
